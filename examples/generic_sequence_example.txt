@@ -1,0 +1,4 @@
+# timestamp left_image_path right_image_path
+0.000000 ./my_left/frame_000000.pgm ./my_right/frame_000000.pgm
+0.050000 ./my_left/frame_000001.pgm ./my_right/frame_000001.pgm
+0.100000 ./my_left/frame_000002.pgm ./my_right/frame_000002.pgm
